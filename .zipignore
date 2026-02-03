@@ -1,0 +1,10 @@
+node_modules/
+.git/
+*.exe
+*.out
+*.log
+*.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.test
